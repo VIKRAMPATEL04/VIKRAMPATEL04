@@ -1,30 +1,25 @@
 # Vikram Patel
 
-I work in agricultural trade in Gujarat, India, and build software for the people who buy, sell and process crops. I studied Information Technology at Ganpat University.
+I’m building **Nexora** in Gujarat, India. My work brings together agricultural exports through **NexoraExim** and an interest in batteries and renewable energy through **Nexora Green**.
+
+## NexoraExim
+
+[**Explore the export catalogue**](https://vikrampatel04.github.io/nexoraexim-website/) · [View the project](https://github.com/VIKRAMPATEL04/nexoraexim-website)
+
+I built a multilingual catalogue for buyers sourcing agricultural products from India. Buyers can review specifications for cumin, mustard, castor and psyllium, then send an enquiry with the quantity and destination they have in mind.
+
+## Nexora Green
+
+I’m exploring how lithium iron phosphate (LFP) batteries can support solar storage and backup power. I’m particularly interested in how daily energy use and the required backup time shape battery selection.
 
 ## AgriMarket India
 
-[**Open the app**](https://vikrampatel04.github.io/AgriMarket-India/) · [Source code](https://github.com/VIKRAMPATEL04/AgriMarket-India) · [Report an issue](https://github.com/VIKRAMPATEL04/AgriMarket-India/issues/new)
+[**Open the app**](https://vikrampatel04.github.io/AgriMarket-India/) · [Source code](https://github.com/VIKRAMPATEL04/AgriMarket-India) · [Share feedback](https://github.com/VIKRAMPATEL04/AgriMarket-India/issues/new)
 
-A question from the trading desk inspired this project. If I pay a farmer today and the buyer pays five days late, how much of my commission goes toward interest?
+My work in Gujarat’s agricultural markets led me to a practical question. If I pay a farmer today and the buyer pays five days late, how much of my commission goes toward interest?
 
-**AgriMarket India** helps commission agents, traders and oil mills answer questions like these in ગુજરાતી, हिन्दी and English.
+I built AgriMarket India to help traders, commission agents and oil mills check those numbers in ગુજરાતી, हिन्दी and English. The app calculates financing costs and oil mill margins, tracks stock and converts published mandi prices into per-bag values.
 
-| At the market | In the app |
-| --- | --- |
-| A buyer asks for more time to pay | Compare the original commission with what remains after interest and expenses. |
-| A mill quotes a seed price | Estimate the break-even price from oil and cake yields, processing costs and freight. |
-| Part of a purchase sells | Track the remaining weight, average cost and realized gain or loss. |
-| A mandi quotes by the quintal | Convert a dated wholesale rate to the value of a bag at its actual weight. |
+---
 
-The calculators and stock book work offline. Market prices can be imported from a file or requested from data.gov.in with an API key.
-
-## Other work
-
-[**NexoraExim**](https://github.com/VIKRAMPATEL04/nexoraexim-website) is a multilingual agricultural export catalogue with product specifications and a buyer enquiry flow.
-
-I use **JavaScript, HTML and CSS** for the interfaces and **Node.js** to test the calculations.
-
-## Feedback from the field
-
-If your market uses a different unit, payment schedule or rounding rule, [share an example](https://github.com/VIKRAMPATEL04/AgriMarket-India/issues/new) with the inputs and expected result. Please use sample numbers and leave out names, invoices and account details.
+I studied Information Technology at Ganpat University. I build web interfaces with **HTML, CSS and JavaScript** and test the calculations with **Node.js**.
